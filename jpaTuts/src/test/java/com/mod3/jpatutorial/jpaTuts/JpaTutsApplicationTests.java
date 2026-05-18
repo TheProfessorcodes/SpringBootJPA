@@ -33,8 +33,8 @@ class JpaTutsApplicationTests {
 
 	@Test
 	void getRepository(){
-		List<ProductEntity> productEntities = productRepository.findByTitle("Nestle");
-		System.out.println(productEntities);
+		List<ProductEntity> productEntities = productRepository.findByTitle("Nestle",null);
+		//System.out.println(productEntities);
 	}
 
 
